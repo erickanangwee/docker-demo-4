@@ -1,0 +1,6 @@
+artifact_location: file:///C:/Users/erick/documents/docker-demo-4/mlruns/366392366049071830
+creation_time: 1771892411183
+experiment_id: '366392366049071830'
+last_update_time: 1771892411183
+lifecycle_stage: active
+name: breast_cancer_experiment

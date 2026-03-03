@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/erick/documents/docker-demo-4/mlruns/366392366049071830/dbf1bf2bece940ca83d39b6b4ac0d62f/artifacts
+end_time: 1771892417813
+entry_point_name: ''
+experiment_id: '366392366049071830'
+lifecycle_stage: active
+run_id: dbf1bf2bece940ca83d39b6b4ac0d62f
+run_name: enthused-ant-448
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1771892411579
+status: 3
+tags: []
+user_id: erick

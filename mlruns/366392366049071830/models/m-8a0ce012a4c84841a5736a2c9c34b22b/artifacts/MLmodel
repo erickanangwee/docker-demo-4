@@ -1,0 +1,22 @@
+artifact_path: file:///C:/Users/erick/documents/docker-demo-4/mlruns/366392366049071830/models/m-8a0ce012a4c84841a5736a2c9c34b22b/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.11.14
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.8.0
+mlflow_version: 3.3.2
+model_id: m-8a0ce012a4c84841a5736a2c9c34b22b
+model_size_bytes: 317188
+model_uuid: m-8a0ce012a4c84841a5736a2c9c34b22b
+prompts: null
+run_id: dbf1bf2bece940ca83d39b6b4ac0d62f
+utc_time_created: '2026-02-24 00:20:11.948610'

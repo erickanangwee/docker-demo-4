@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+.git/
+mlruns/
+mlflow.db
+*.ipynb
+*.log
+.DS_Store
